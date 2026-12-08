@@ -1,0 +1,15 @@
+# Rust
+/target/
+**/target/
+# Node / web UI
+node_modules/
+dist/
+# Tauri
+src-tauri/gen/
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+# Editors
+.vscode/
+.idea/
